@@ -3,7 +3,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/cengiz7](https://github.com/cengiz7?tab=repositories)
 
-- 📝 My portfolio website at [cengizucgul.com](cengizucgul.com)
+- 📝 My portfolio website at [cengizucgul.com](https://cengizucgul.com)
 
 - 📫 How to reach me **cengizucgul07@gmail.com**
 
