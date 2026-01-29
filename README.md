@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Cengiz</h1>
 <h3 align="center">A Full Stack Web Developer</h3>
 
-- 👨‍💻 All of my projects are available at [https://github.com/cengiz7](https://github.com/cengiz7?tab=repositories)
+- 👨‍💻 Some of my projects are available at [https://github.com/cengiz7](https://github.com/cengiz7?tab=repositories)
 
 - 📝 My portfolio website at [cengizucgul.com](https://cengizucgul.com)
 
